@@ -1,169 +1,274 @@
 
 # Knight's Tour Solver
-## User Manual
+# User Manual
 
-### 1. Introduction
+## 1. Introduction
 
 Knight's Tour Solver is a Python application
-that provides a graphical interface for
-visualizing the Knight's Tour problem.
+designed to solve and visualize the Knight's
+Tour problem.
 
-The user can select a board size, choose an
-algorithm, select the knight's starting position,
-and visualize the knight's movements.
+The goal is to move a knight across a chessboard
+so that every square is visited exactly once.
 
-### 2. System Requirements
+The application supports three algorithms:
+
+- Backtracking
+- Genetic Algorithm (GA)
+- Memetic Algorithm (MA)
+
+Users can select the board size, choose an
+algorithm, run the solver, visualize a complete
+solution, compare results, and export data.
+
+## 2. System Requirements
 
 - Windows operating system
 - Python 3.13
-- Tkinter GUI library
-- Visual Studio Code or another Python editor
+- Tkinter
+- Project source files
+- Required Python dependencies
 
-### 3. How to Run the Application
+## 3. How to Run the Application
 
 1. Open the AI-Project folder in Visual Studio Code.
-2. Open the terminal.
+2. Open the Terminal.
 3. Run the following command:
 
     python src/gui.py
 
 4. The Knight's Tour Solver window will appear.
 
-### 4. Main Interface
+## 4. Main Interface
 
-The main interface includes:
+The interface contains:
 
 - Board Size selection
-- Algorithm selection
+- Algorithm dropdown
 - Interactive chessboard
 - Draw Board button
-- Animation controls
+- Run Algorithm button
+- Previous button
+- Next button
+- Play button
+- Pause button
+- Reset button
 - View Results button
 - Compare Algorithms button
 - Export Results button
 
-### 5. Selecting the Board Size
+## 5. Selecting Board Size
 
-1. Enter a number in the Board Size field.
-2. The supported range is 1 to 16.
+1. Enter the desired board size.
+2. The accepted range is 1 to 16.
 3. Click Draw Board.
-4. The chessboard will update to the selected size.
+4. The chessboard updates to the selected size.
 
-An error message appears if the entered size is invalid.
+Note:
+Not every board size has a complete knight's tour,
+and larger boards may require more processing time.
 
-### 6. Selecting an Algorithm
+Invalid inputs display an error message.
 
-The Algorithm dropdown contains:
-
-- Backtracking
-- Genetic Algorithm
-- Memetic Algorithm
-
-The user can select the desired algorithm.
-
-Note: Actual algorithm execution will be
-available after integration.
-
-### 7. Selecting the Starting Position
+## 6. Selecting the Starting Position
 
 1. Click on any square of the chessboard.
-2. The knight moves to the selected square.
+2. The knight is placed on the selected square.
 3. The starting row and column are updated.
-4. Available legal moves are highlighted in green.
+4. Legal knight moves are highlighted in green.
 
-### 8. Legal Knight Moves
+Row and column indices start from zero.
 
-A knight moves in an L-shaped pattern:
+## 7. Selecting an Algorithm
 
-- Two squares vertically and one horizontally.
-- Two squares horizontally and one vertically.
+Open the Algorithm dropdown.
 
-The application highlights valid destinations
-that are inside the chessboard.
+Choose one of the following:
 
-### 9. Animation Controls
+### Backtracking
 
-The application provides five animation buttons.
+Backtracking systematically explores legal
+knight movements to search for a complete tour.
 
-Previous:
-Moves the animation one step backward.
+### Genetic Algorithm
 
-Next:
-Moves the animation one step forward.
+The Genetic Algorithm uses an evolutionary
+search process to improve candidate solutions.
 
-Play:
-Automatically displays the knight's movements.
+It may return a partial-quality result if no
+complete tour is found.
 
-Pause:
-Stops automatic playback at the current step.
+### Memetic Algorithm
 
-Reset:
-Returns the animation to the starting position.
+The Memetic Algorithm combines evolutionary
+search with local improvement techniques.
 
-The currently displayed animation uses a
-temporary demonstration path.
+It may also return a result without finding
+a complete tour.
 
-### 10. Viewing Results
+## 8. Running an Algorithm
 
-Click View Results to open the results window.
+1. Select the board size.
+2. Click Draw Board.
+3. Select the starting square.
+4. Choose the desired algorithm.
+5. Click Run Algorithm.
 
-The window contains fields for:
+The application executes the selected algorithm.
 
-- Selected algorithm
-- Execution time
-- Memory usage
-- Success status
+If a complete valid tour is found, its path
+can be displayed on the chessboard.
+
+If no complete solution is found, the application
+displays an informative message and available
+performance information.
+
+## 9. Understanding the Chessboard
+
+The chessboard uses alternating light and
+dark squares.
+
+The knight is represented by a chess knight icon.
+
+Green squares indicate legal destinations
+from the knight's current position.
+
+Numbers on the board indicate the order in
+which previously displayed squares were visited.
+
+## 10. Animation Controls
+
+### Previous
+
+Moves backward by one displayed step.
+
+### Next
+
+Moves forward by one displayed step.
+
+### Play
+
+Starts or resumes the animation of an
+available complete solution.
+
+### Pause
+
+Temporarily stops automatic animation.
+
+### Reset
+
+Returns the animation to its starting step.
+
+When a complete solution is found,
+Run Algorithm may start the animation
+automatically.
+
+## 11. Viewing Algorithm Results
+
+Click View Results after running an algorithm.
+
+The results window displays available information,
+including:
+
+- Algorithm name
+- Found status
+- Execution time in seconds
+- Peak traced memory in MB
+- Solution quality percentage
 - Solution length
+- Generations completed, where applicable
 
-Actual values will be displayed after
-the algorithms and performance metrics
-are connected to the GUI.
+Found = True means that a complete solution
+was found.
 
-### 11. Comparing Algorithms
+Found = False means that the algorithm did
+not find a complete solution during that run.
 
-Click Compare Algorithms to open
-the comparison window.
+A failed search does not necessarily indicate
+a software error.
 
-The table contains:
+## 12. Comparing Algorithms
 
-- Backtracking
-- Genetic Algorithm
-- Memetic Algorithm
+1. Run the algorithms to record results.
+2. Click Compare Algorithms.
+3. Review the comparison information.
 
-The comparison interface will display
-real performance results after integration.
+The comparison allows users to examine the
+performance of the executed algorithms.
 
-### 12. Exporting Results
+For fair comparisons, use the same board size,
+starting position, and appropriate test settings.
 
-The Export Results button is currently disabled.
+## 13. Exporting Results
 
-It will become available after integrating
-the results export functionality.
+1. Execute one or more algorithms.
+2. Click Export Results.
+3. Follow the application's export process.
+4. Locate the generated CSV file.
+5. Open the file using Excel or a text editor.
 
-### 13. Error Handling
+The CSV contains recorded execution information
+for further analysis and reporting.
 
-Invalid Board Size:
-An error message appears when the user
-enters a size outside the allowed range
-or provides an invalid value.
+## 14. Error Handling
 
-Animation:
-The playback stops when it reaches
-the end of the available demonstration path.
+### Invalid Board Size
 
-### 14. Current Limitations
+If the input is outside the supported range,
+the application displays an error message.
 
-- The animation currently uses a demonstration path.
-- Real Knight's Tour algorithms are not yet integrated.
-- Results and comparison values are placeholders.
-- The export functionality is not yet connected.
+### No Complete Tour
 
-### 15. Conclusion
+If an algorithm fails to find a complete solution,
+the application displays a notification.
 
-The Knight's Tour Solver GUI provides an
-interactive chessboard, legal move
-visualization, and animation controls.
+The user can try:
 
-After integration, the application will
-support displaying real algorithm solutions,
-performance results, and comparisons.
+- A different board size
+- A different starting position
+- Another algorithm
+- Different parameters, when supported
+
+### No Available Solution Animation
+
+A complete solution must be available before
+its full tour can be animated.
+
+## 15. Current Limitations
+
+- Genetic and Memetic Algorithms do not guarantee
+  a complete solution on every run.
+- Execution time depends on board size,
+  parameters, and the computer being used.
+- Larger instances may require additional time.
+- Recorded runs alone do not replace controlled
+  repeated benchmarking experiments.
+
+## 16. Screenshots
+
+Add screenshots of the final application:
+
+Figure 1: Main GUI and chessboard
+
+Figure 2: Backtracking complete tour animation
+
+Figure 3: Genetic Algorithm result
+
+Figure 4: Memetic Algorithm result
+
+Figure 5: View Results window
+
+Figure 6: Compare Algorithms window
+
+Figure 7: Exported CSV results
+
+## 17. Conclusion
+
+Knight's Tour Solver provides an interactive
+environment for exploring the Knight's Tour
+problem using three different algorithms.
+
+The application allows users to configure the
+board, execute algorithms, visualize complete
+solutions, inspect performance results,
+compare algorithms, and export recorded data.

@@ -1,11 +1,15 @@
 
-# Knight's Tour Solver - GUI Testing Report
+# Knight's Tour Solver
+# GUI Testing Report
 
 ## 1. Objective
 
-The objective of GUI testing is to verify that the
-Knight's Tour Solver interface works correctly
-and responds to user interactions.
+The purpose of GUI testing is to verify that the
+Knight's Tour Solver interface functions correctly.
+
+Testing covers user input, board visualization,
+algorithm execution, animation controls, performance
+results, algorithm comparison, and CSV export.
 
 ## 2. Test Environment
 
@@ -13,73 +17,126 @@ and responds to user interactions.
 - GUI Framework: Tkinter
 - Operating System: Windows
 - Development Environment: Visual Studio Code
+- Version Control: Git and GitHub
 
-## 3. GUI Test Cases
+## 3. Functional GUI Test Cases
 
 | ID | Test Case | Expected Result | Status |
 |---|---|---|---|
-| TC01 | Launch the application | Main window opens successfully | Pass |
-| TC02 | Change board size to 5 | A 5x5 chessboard is displayed | Pass |
-| TC03 | Enter invalid board size 20 | An error message appears | Pass |
-| TC04 | Click on a chessboard square | Knight moves to the selected square | Pass |
-| TC05 | Select the center square on an 8x8 board | 8 legal knight moves are highlighted | Pass |
-| TC06 | Click Next | Knight moves one step forward | Pass |
-| TC07 | Click Previous | Knight moves one step backward | Pass |
-| TC08 | Click Play | Knight moves automatically | Pass |
-| TC09 | Click Pause | Animation stops | Pass |
-| TC10 | Click Reset | Knight returns to the starting position | Pass |
-| TC11 | Open View Results | Results window opens successfully | Pass |
-| TC12 | Open Compare Algorithms | Comparison window opens successfully | Pass |
-| TC13 | Check Export Results | Button is disabled before integration | Pass |
+| TC01 | Launch the application | The main window opens successfully | Pass |
+| TC02 | Enter board size 5 | A 5x5 chessboard is displayed | Pass |
+| TC03 | Enter invalid board size 20 | An error message is displayed | Pass |
+| TC04 | Click on a board square | The starting position changes | Pass |
+| TC05 | Select a center square on an 8x8 board | Eight legal moves are highlighted | Pass |
+| TC06 | Click Next | The knight moves one step forward | Pass |
+| TC07 | Click Previous | The knight moves one step backward | Pass |
+| TC08 | Click Play | The animation starts | Pass |
+| TC09 | Click Pause | The animation stops | Pass |
+| TC10 | Click Reset | The animation returns to the beginning | Pass |
+| TC11 | Open View Results | The results window opens | Pass |
+| TC12 | Open Compare Algorithms | The comparison window opens | Pass |
+| TC13 | Select an algorithm | The selected algorithm is displayed | Pass |
 
-## 4. Test Results Summary
+## 4. Algorithm Integration Tests
 
-- Total Test Cases: 13
-- Passed Test Cases: 13
-- Failed Test Cases: 0
-- Not Tested: 0
-- Pass Rate: 100%
+| ID | Test Case | Expected Result | Status |
+|---|---|---|---|
+| TC14 | Run Backtracking on 5x5 | A complete knight's tour is found | Pass |
+| TC15 | Run Backtracking on 8x8 | A complete tour is displayed through animation | Pass |
+| TC16 | Run Genetic Algorithm on 5x5 | The actual result and quality are displayed | Pass |
+| TC17 | Run Memetic Algorithm on 5x5 | The actual result and quality are displayed | Pass |
+| TC18 | Run an algorithm without a complete solution | A No Complete Tour message is displayed | Pass |
+| TC19 | Open View Results after execution | Actual execution metrics are displayed | Pass |
+| TC20 | Open Compare Algorithms | Recorded results are displayed for comparison | Pass |
+| TC21 | Click Export Results | Results are exported to CSV successfully | Pass |
 
-## 5. Features Tested
+## 5. Observed Algorithm Behavior
 
-The following GUI features were tested:
+### Backtracking
 
-1. Chessboard visualization
-2. Board size selection
-3. Algorithm selection interface
-4. Starting position selection
-5. Legal knight moves highlighting
-6. Step-by-step animation
-7. Automatic animation playback
-8. Animation pause and reset
-9. Results window
-10. Algorithm comparison window
-11. Export button availability
+Backtracking successfully produced complete tours
+for the tested 5x5 and 8x8 boards.
 
-## 6. Current Limitations
+The generated tour was displayed on the chessboard
+using the animation controls.
 
-- The animation currently uses a demonstration path.
-- Backtracking, Genetic Algorithm, and Memetic
-  Algorithm are not yet integrated.
-- Actual execution time and memory usage are
-  not yet displayed.
-- The comparison table currently contains
-  placeholder values.
-- Export Results remains disabled until
-  performance integration is completed.
+### Genetic Algorithm
 
-## 7. Conclusion
+The Genetic Algorithm executed successfully.
 
-All 13 GUI test cases passed successfully.
+In the observed 5x5 test, it did not find a
+complete tour.
 
-The implemented interface correctly displays the
-chessboard, highlights legal knight moves, handles
-board size validation, and provides working
-animation controls.
+The application correctly displayed the failure
+status and solution quality.
 
-The results and comparison windows also open
-successfully.
+### Memetic Algorithm
 
-Further integration testing will be required
-after connecting the actual Knight's Tour algorithms
-and performance measurement components.
+The Memetic Algorithm executed successfully.
+
+In the observed 5x5 test, it did not find a
+complete tour.
+
+The application displayed the quality, execution
+time, memory usage, and generation count.
+
+## 6. Results Display Testing
+
+The View Results window displays:
+
+- Algorithm name
+- Success status
+- Execution time
+- Peak traced memory
+- Solution quality
+- Solution length
+- Number of generations, when applicable
+
+The displayed metrics are obtained from actual
+algorithm execution.
+
+## 7. Comparison Testing
+
+The Compare Algorithms window opens successfully.
+
+It provides a comparison interface for the
+recorded algorithm execution results.
+
+The results must be interpreted according to
+the board size and parameters used in each run.
+
+## 8. Export Testing
+
+The Export Results feature was tested successfully.
+
+The application generated a CSV file containing
+recorded algorithm results.
+
+The exported file can be opened using spreadsheet
+software or a text editor.
+
+## 9. Test Limitations
+
+- Genetic and Memetic Algorithms may not produce
+  complete tours in every execution.
+- Randomized algorithms require repeated runs
+  for reliable performance evaluation.
+- The testing reported here focuses on GUI
+  functionality and observed integration behavior.
+- Final performance benchmarking is documented
+  separately.
+- Final regression testing should be repeated
+  after any additional code changes.
+
+## 10. Conclusion
+
+The tested GUI functionality and algorithm
+integration features operated as expected.
+
+The application supports board visualization,
+algorithm selection and execution, knight
+movement animation, performance result display,
+algorithm comparison, and CSV export.
+
+Further regression and performance testing should
+be performed before final submission.
