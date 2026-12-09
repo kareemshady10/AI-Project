@@ -101,7 +101,9 @@ def solve_backtracking(
     board_area = size * size
     maximum_fitness = board_area - 1 + int(run_config.closed_tour)
 
-    tracemalloc.start()
+    owns_tracemalloc = not tracemalloc.is_tracing()
+    if owns_tracemalloc:
+        tracemalloc.start()
     started = perf_counter()
     try:
         adjacency = _build_neighbors(size)
@@ -156,7 +158,8 @@ def solve_backtracking(
         elapsed_seconds = perf_counter() - started
         _, peak_memory_bytes = tracemalloc.get_traced_memory()
     finally:
-        tracemalloc.stop()
+        if owns_tracemalloc:
+            tracemalloc.stop()
 
     best_candidate = tuple(_index_to_cell(square, size) for square in best_path)
     found = bool(found and validate_tour(
