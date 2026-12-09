@@ -14,7 +14,7 @@ config = MAConfig(
     local_search_steps=10
 )
 
-board_sizes = [5, 6, 8]
+board_sizes = [5, 6, 7, 8]
 
 for size in board_sizes:
 
@@ -78,4 +78,4 @@ for size in board_sizes:
     print(f"Average quality: {average_quality:.2f}%")
     print(f"Average execution time: {average_time:.3f}s")
 
-print("\n========== ALL 30 EXPERIMENTS COMPLETED ==========")
+print("\n========== ALL 40 EXPERIMENTS COMPLETED ==========")
