@@ -1,0 +1,290 @@
+[
+  {
+    "group": "baseline_n5",
+    "runs": 10,
+    "successes": 10,
+    "success_rate_percent": 100.0,
+    "quality_mean_percent": 100.0,
+    "quality_percent": {
+      "mean": 100.0,
+      "median": 100.0,
+      "stdev": 0.0,
+      "best": 100.0,
+      "worst": 100.0
+    },
+    "fitness_mean": 24,
+    "fitness_evaluations": {
+      "mean": 8500,
+      "median": 8500.0,
+      "stdev": 623.6095644623235,
+      "best": 7500,
+      "worst": 9500
+    },
+    "time_seconds": {
+      "mean": 1.2078558585999997,
+      "median": 1.2129488544999996,
+      "stdev": 0.09175235431085611,
+      "best": 1.0607961249999995,
+      "worst": 1.3445891249999997
+    },
+    "peak_traced_memory_bytes": {
+      "mean": 262880,
+      "median": 261372.0,
+      "stdev": 5370.0433269512205,
+      "best": 259784,
+      "worst": 277900
+    }
+  },
+  {
+    "group": "baseline_n6",
+    "runs": 10,
+    "successes": 10,
+    "success_rate_percent": 100.0,
+    "quality_mean_percent": 100.0,
+    "quality_percent": {
+      "mean": 100.0,
+      "median": 100.0,
+      "stdev": 0.0,
+      "best": 100.0,
+      "worst": 100.0
+    },
+    "fitness_mean": 35,
+    "fitness_evaluations": {
+      "mean": 13600,
+      "median": 13500.0,
+      "stdev": 1048.8088481701516,
+      "best": 12500,
+      "worst": 15500
+    },
+    "time_seconds": {
+      "mean": 2.7220729414999987,
+      "median": 2.707283895999998,
+      "stdev": 0.2282032459723767,
+      "best": 2.3985144579999975,
+      "worst": 3.0691649159999983
+    },
+    "peak_traced_memory_bytes": {
+      "mean": 347801.2,
+      "median": 348046.0,
+      "stdev": 1465.384955111341,
+      "best": 344884,
+      "worst": 349492
+    }
+  },
+  {
+    "group": "baseline_n8",
+    "runs": 10,
+    "successes": 8,
+    "success_rate_percent": 80.0,
+    "quality_mean_percent": 99.68253968253968,
+    "quality_percent": {
+      "mean": 99.68253968253968,
+      "median": 100.0,
+      "stdev": 0.6692651132631466,
+      "best": 100.0,
+      "worst": 98.41269841269842
+    },
+    "fitness_mean": 62.8,
+    "fitness_evaluations": {
+      "mean": 78950,
+      "median": 29250.0,
+      "stdev": 81083.78725463898,
+      "best": 27000,
+      "worst": 200500
+    },
+    "time_seconds": {
+      "mean": 25.814358204199998,
+      "median": 11.011317603999998,
+      "stdev": 24.585105304957917,
+      "best": 9.399652375000016,
+      "worst": 63.817777042
+    },
+    "peak_traced_memory_bytes": {
+      "mean": 576444,
+      "median": 569074.0,
+      "stdev": 12313.48543490248,
+      "best": 567288,
+      "worst": 594260
+    }
+  },
+  {
+    "group": "population_100_n6",
+    "runs": 10,
+    "successes": 1,
+    "success_rate_percent": 10.0,
+    "quality_mean_percent": 96.57142857142857,
+    "quality_percent": {
+      "mean": 96.57142857142857,
+      "median": 97.14285714285714,
+      "stdev": 1.807015805810499,
+      "best": 100.0,
+      "worst": 94.28571428571429
+    },
+    "fitness_mean": 33.8,
+    "fitness_evaluations": {
+      "mean": 36410,
+      "median": 40100.0,
+      "stdev": 11668.80456602132,
+      "best": 3200,
+      "worst": 40100
+    },
+    "time_seconds": {
+      "mean": 6.627143658400001,
+      "median": 7.1028063544999895,
+      "stdev": 2.1545633579174277,
+      "best": 0.6026259999999866,
+      "worst": 8.35766783300005
+    },
+    "peak_traced_memory_bytes": {
+      "mean": 79552.8,
+      "median": 79588.0,
+      "stdev": 208.28868854975724,
+      "best": 79260,
+      "worst": 80000
+    }
+  },
+  {
+    "group": "population_300_n6",
+    "runs": 10,
+    "successes": 10,
+    "success_rate_percent": 100.0,
+    "quality_mean_percent": 100.0,
+    "quality_percent": {
+      "mean": 100.0,
+      "median": 100.0,
+      "stdev": 0.0,
+      "best": 100.0,
+      "worst": 100.0
+    },
+    "fitness_mean": 35,
+    "fitness_evaluations": {
+      "mean": 8730,
+      "median": 8700.0,
+      "stdev": 1135.3413583587978,
+      "best": 7500,
+      "worst": 11400
+    },
+    "time_seconds": {
+      "mean": 1.8156043583999975,
+      "median": 1.7856546874999708,
+      "stdev": 0.24481552945058901,
+      "best": 1.5029353329999822,
+      "worst": 2.412231874999975
+    },
+    "peak_traced_memory_bytes": {
+      "mean": 211083.2,
+      "median": 210700.0,
+      "stdev": 1046.4072714664103,
+      "best": 209336,
+      "worst": 212876
+    }
+  },
+  {
+    "group": "mutation_005_n6",
+    "runs": 10,
+    "successes": 10,
+    "success_rate_percent": 100.0,
+    "quality_mean_percent": 100.0,
+    "quality_percent": {
+      "mean": 100.0,
+      "median": 100.0,
+      "stdev": 0.0,
+      "best": 100.0,
+      "worst": 100.0
+    },
+    "fitness_mean": 35,
+    "fitness_evaluations": {
+      "mean": 6840,
+      "median": 7050.0,
+      "stdev": 505.9644256269407,
+      "best": 6000,
+      "worst": 7500
+    },
+    "time_seconds": {
+      "mean": 1.3443982250000146,
+      "median": 1.3848215000000152,
+      "stdev": 0.09904307019672258,
+      "best": 1.1822645420000413,
+      "worst": 1.4566168750000088
+    },
+    "peak_traced_memory_bytes": {
+      "mean": 207217.6,
+      "median": 206944.0,
+      "stdev": 814.3233319074733,
+      "best": 206320,
+      "worst": 208496
+    }
+  },
+  {
+    "group": "mutation_040_n6",
+    "runs": 10,
+    "successes": 10,
+    "success_rate_percent": 100.0,
+    "quality_mean_percent": 100.0,
+    "quality_percent": {
+      "mean": 100.0,
+      "median": 100.0,
+      "stdev": 0.0,
+      "best": 100.0,
+      "worst": 100.0
+    },
+    "fitness_mean": 35,
+    "fitness_evaluations": {
+      "mean": 10020,
+      "median": 9600.0,
+      "stdev": 1097.2693379476161,
+      "best": 9000,
+      "worst": 12600
+    },
+    "time_seconds": {
+      "mean": 2.0397673873999964,
+      "median": 1.9739584579999985,
+      "stdev": 0.21477268431625904,
+      "best": 1.8465678329999946,
+      "worst": 2.539262082999983
+    },
+    "peak_traced_memory_bytes": {
+      "mean": 213392.8,
+      "median": 213222.0,
+      "stdev": 831.4395548284513,
+      "best": 212104,
+      "worst": 214592
+    }
+  },
+  {
+    "group": "order_crossover_n6",
+    "runs": 10,
+    "successes": 1,
+    "success_rate_percent": 10.0,
+    "quality_mean_percent": 95.42857142857143,
+    "quality_percent": {
+      "mean": 95.42857142857143,
+      "median": 95.71428571428572,
+      "stdev": 3.0713362850661126,
+      "best": 100.0,
+      "worst": 88.57142857142857
+    },
+    "fitness_mean": 33.4,
+    "fitness_evaluations": {
+      "mean": 115650,
+      "median": 120300.0,
+      "stdev": 14704.591119782965,
+      "best": 73800,
+      "worst": 120300
+    },
+    "time_seconds": {
+      "mean": 6.615111670600004,
+      "median": 6.875710958000013,
+      "stdev": 0.8603437420261332,
+      "best": 4.169125291,
+      "worst": 6.944788000000017
+    },
+    "peak_traced_memory_bytes": {
+      "mean": 216536.5,
+      "median": 216400.0,
+      "stdev": 347.8234705517537,
+      "best": 216140,
+      "worst": 217233
+    }
+  }
+]
