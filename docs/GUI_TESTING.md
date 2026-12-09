@@ -1,19 +1,12 @@
-
-# Knight's Tour Solver
-# GUI Testing Report
+# Knight's Tour Solver — GUI Testing Report
 
 ## 1. Objective
 
-The purpose of GUI testing is to verify that the
-Knight's Tour Solver interface functions correctly.
-
-Testing covers user input, board visualization,
-algorithm execution, animation controls, performance
-results, algorithm comparison, and CSV export.
+The purpose of GUI testing is to verify that the Knight's Tour Solver interface functions correctly. Testing covers user input, board visualization, algorithm execution, animation controls, performance results, algorithm comparison, and CSV export.
 
 ## 2. Test Environment
 
-- Programming Language: Python 3.13
+- Programming Language: Python 3.13 (as recorded in the original test environment)
 - GUI Framework: Tkinter
 - Operating System: Windows
 - Development Environment: Visual Studio Code
@@ -27,7 +20,7 @@ results, algorithm comparison, and CSV export.
 | TC02 | Enter board size 5 | A 5x5 chessboard is displayed | Pass |
 | TC03 | Enter invalid board size 20 | An error message is displayed | Pass |
 | TC04 | Click on a board square | The starting position changes | Pass |
-| TC05 | Select a center square on an 8x8 board | Eight legal moves are highlighted | Pass |
+| TC05 | Select a center square on an 8x8 board | Legal knight moves are highlighted | Pass |
 | TC06 | Click Next | The knight moves one step forward | Pass |
 | TC07 | Click Previous | The knight moves one step backward | Pass |
 | TC08 | Click Play | The animation starts | Pass |
@@ -54,31 +47,15 @@ results, algorithm comparison, and CSV export.
 
 ### Backtracking
 
-Backtracking successfully produced complete tours
-for the tested 5x5 and 8x8 boards.
-
-The generated tour was displayed on the chessboard
-using the animation controls.
+Backtracking successfully produced complete tours for the tested 5x5 and 8x8 boards. The generated tour was displayed on the chessboard using the animation controls.
 
 ### Genetic Algorithm
 
-The Genetic Algorithm executed successfully.
-
-In the observed 5x5 test, it did not find a
-complete tour.
-
-The application correctly displayed the failure
-status and solution quality.
+The Genetic Algorithm executed successfully. In the previously recorded 5x5 observation, it did not find a complete tour; the application displayed the failure status and solution quality. This is an individual stochastic run, not evidence that the algorithm always fails on this board size.
 
 ### Memetic Algorithm
 
-The Memetic Algorithm executed successfully.
-
-In the observed 5x5 test, it did not find a
-complete tour.
-
-The application displayed the quality, execution
-time, memory usage, and generation count.
+The earlier 5x5 observation in this document reported no complete tour. That observation was superseded by subsequent manual testing: the user confirmed successful complete-tour results on 5x5, 6x6, 7x7, and 8x8 using the updated Memetic Algorithm implementation. These are functional smoke-test observations and should not be confused with the repeated-run experiment results stored in the `ma_*_raw_results.csv` files. Those CSV files contain mixed outcomes and must be analyzed separately for statistical reporting.
 
 ## 6. Results Display Testing
 
@@ -92,51 +69,24 @@ The View Results window displays:
 - Solution length
 - Number of generations, when applicable
 
-The displayed metrics are obtained from actual
-algorithm execution.
+The displayed metrics are obtained from algorithm execution.
 
 ## 7. Comparison Testing
 
-The Compare Algorithms window opens successfully.
-
-It provides a comparison interface for the
-recorded algorithm execution results.
-
-The results must be interpreted according to
-the board size and parameters used in each run.
+The Compare Algorithms window opens successfully and provides a comparison interface for recorded algorithm execution results. Results must be interpreted according to the board size, starting position, parameters, and stopping conditions used in each run. A single run is not sufficient for a reliable comparison of randomized algorithms.
 
 ## 8. Export Testing
 
-The Export Results feature was tested successfully.
-
-The application generated a CSV file containing
-recorded algorithm results.
-
-The exported file can be opened using spreadsheet
-software or a text editor.
+The Export Results feature was tested successfully. The application generated a CSV file containing recorded algorithm results. The exported file can be opened using spreadsheet software or a text editor.
 
 ## 9. Test Limitations
 
-- Genetic and Memetic Algorithms may not produce
-  complete tours in every execution.
-- Randomized algorithms require repeated runs
-  for reliable performance evaluation.
-- The testing reported here focuses on GUI
-  functionality and observed integration behavior.
-- Final performance benchmarking is documented
-  separately.
-- Final regression testing should be repeated
-  after any additional code changes.
+- Genetic and Memetic Algorithms are stochastic and may not produce complete tours in every execution.
+- Randomized algorithms require repeated runs for reliable performance evaluation.
+- The successful manual Memetic Algorithm tests establish observed functionality on the tested board sizes; they do not establish a 100% success rate.
+- The repeated-run CSV files must be used for statistical performance analysis, with their configurations and limitations stated clearly.
+- GUI functional testing and controlled performance benchmarking are separate activities.
 
 ## 10. Conclusion
 
-The tested GUI functionality and algorithm
-integration features operated as expected.
-
-The application supports board visualization,
-algorithm selection and execution, knight
-movement animation, performance result display,
-algorithm comparison, and CSV export.
-
-Further regression and performance testing should
-be performed before final submission.
+The tested GUI functionality and algorithm integration features operated as expected. The application supports board visualization, algorithm selection and execution, knight movement animation, performance result display, algorithm comparison, and CSV export. Subsequent manual testing also confirmed that the updated Memetic Algorithm could produce complete tours on the tested 5x5, 6x6, 7x7, and 8x8 boards. These functional observations do not replace repeated controlled experiments for the final performance comparison.
