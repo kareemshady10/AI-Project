@@ -1,4 +1,0 @@
-algorithm,board_size,execution_time,memory_usage,success
-Backtracking,6x6,0.5,10,True
-Genetic Algorithm,6x6,0.8,12,True
-Memetic Algorithm,6x6,1.2,15,False
