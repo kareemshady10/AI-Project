@@ -109,7 +109,12 @@ def solve_memetic(size, start=(0, 0), config=None, seed=None):
     rng = Random(seed)
     maximum_fitness = size * size - 1 + int(ga.closed_tour)
 
-    tracemalloc.start()
+    # Start memory tracing only if it is not already active.
+    # This allows the shared benchmarking wrapper to manage tracing.
+    tracing_started_here = not tracemalloc.is_tracing()
+
+    if tracing_started_here:
+        tracemalloc.start()
 
     try:
         start_time = perf_counter()
@@ -221,7 +226,10 @@ def solve_memetic(size, start=(0, 0), config=None, seed=None):
         _, peak_memory = tracemalloc.get_traced_memory()
 
     finally:
-        tracemalloc.stop()
+        # Stop tracing only if this function started it.
+        # If an external benchmark started it, leave it active.
+        if tracing_started_here:
+            tracemalloc.stop()
 
     found = (
         best_score == maximum_fitness
