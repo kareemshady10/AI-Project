@@ -1,0 +1,4 @@
+# No third-party Python packages are required by the core application.
+# The project uses Python standard-library modules only.
+# Tkinter is included with most Windows Python installations; on some Linux
+# distributions it may need to be installed through the system package manager.
