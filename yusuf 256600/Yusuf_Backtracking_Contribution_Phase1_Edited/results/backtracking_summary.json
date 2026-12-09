@@ -1,0 +1,143 @@
+{
+  "algorithm": "Depth-first backtracking with dynamic Warnsdorff move ordering",
+  "tour_type": "open",
+  "board_sizes": [
+    5,
+    6,
+    8
+  ],
+  "start_square": [
+    0,
+    0
+  ],
+  "repetitions_per_size": 10,
+  "ordering": "At each step, try the unvisited legal square with the fewest onward unvisited moves first; ties use row-major square index.",
+  "randomized": false,
+  "repeatability_note": "The solver is deterministic under fixed size, start, and ordering. Repeated runs measure runtime/memory variation; node counts and tours are expected to match.",
+  "python_version": "3.9.6",
+  "platform": "macOS-15.6.1-arm64-arm-64bit",
+  "timestamp_utc": "2026-12-09T00:27:09.974890+00:00",
+  "timing_note": "Elapsed time and tracemalloc peak cover adjacency setup and search; independent result validation is outside the measured interval.",
+  "summary_by_size": {
+    "5": {
+      "runs": 10,
+      "successes": 10,
+      "success_rate_percent": 100.0,
+      "elapsed_seconds": {
+        "mean": 0.00021140000000000048,
+        "median": 0.0002090005000000006,
+        "standard_deviation": 1.198219719231517e-05,
+        "best": 0.000198541999999996,
+        "worst": 0.00023029199999999306
+      },
+      "peak_traced_memory_bytes": {
+        "mean": 8332.0,
+        "median": 6216.0,
+        "standard_deviation": 4736.07845280366,
+        "best": 6080.0,
+        "worst": 20016.0
+      },
+      "nodes_expanded": {
+        "mean": 25.0,
+        "median": 25.0,
+        "standard_deviation": 0.0,
+        "best": 25.0,
+        "worst": 25.0
+      },
+      "backtracks": {
+        "mean": 0.0,
+        "median": 0.0,
+        "standard_deviation": 0.0,
+        "best": 0.0,
+        "worst": 0.0
+      },
+      "quality_percent": {
+        "mean": 100.0,
+        "median": 100.0,
+        "standard_deviation": 0.0,
+        "best": 100.0,
+        "worst": 100.0
+      }
+    },
+    "6": {
+      "runs": 10,
+      "successes": 10,
+      "success_rate_percent": 100.0,
+      "elapsed_seconds": {
+        "mean": 0.00032161259999999997,
+        "median": 0.00031172949999999644,
+        "standard_deviation": 1.9975902628473827e-05,
+        "best": 0.0003074160000000048,
+        "worst": 0.0003712500000000035
+      },
+      "peak_traced_memory_bytes": {
+        "mean": 9293.5,
+        "median": 7039.5,
+        "standard_deviation": 6463.653340023736,
+        "best": 6600.0,
+        "worst": 27560.0
+      },
+      "nodes_expanded": {
+        "mean": 36.0,
+        "median": 36.0,
+        "standard_deviation": 0.0,
+        "best": 36.0,
+        "worst": 36.0
+      },
+      "backtracks": {
+        "mean": 0.0,
+        "median": 0.0,
+        "standard_deviation": 0.0,
+        "best": 0.0,
+        "worst": 0.0
+      },
+      "quality_percent": {
+        "mean": 100.0,
+        "median": 100.0,
+        "standard_deviation": 0.0,
+        "best": 100.0,
+        "worst": 100.0
+      }
+    },
+    "8": {
+      "runs": 10,
+      "successes": 10,
+      "success_rate_percent": 100.0,
+      "elapsed_seconds": {
+        "mean": 0.0007624664999999975,
+        "median": 0.0007084790000000049,
+        "standard_deviation": 0.00010909799641224445,
+        "best": 0.0006630410000000031,
+        "worst": 0.0009358749999999888
+      },
+      "peak_traced_memory_bytes": {
+        "mean": 15105.9,
+        "median": 12521.5,
+        "standard_deviation": 6042.617726522909,
+        "best": 11544.0,
+        "worst": 31224.0
+      },
+      "nodes_expanded": {
+        "mean": 64.0,
+        "median": 64.0,
+        "standard_deviation": 0.0,
+        "best": 64.0,
+        "worst": 64.0
+      },
+      "backtracks": {
+        "mean": 0.0,
+        "median": 0.0,
+        "standard_deviation": 0.0,
+        "best": 0.0,
+        "worst": 0.0
+      },
+      "quality_percent": {
+        "mean": 100.0,
+        "median": 100.0,
+        "standard_deviation": 0.0,
+        "best": 100.0,
+        "worst": 100.0
+      }
+    }
+  }
+}
