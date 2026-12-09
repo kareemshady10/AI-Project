@@ -8,7 +8,7 @@ root.title("Knight's Tour Solver")
 root.geometry("780x850")
 root.configure(bg="#F5F5F5")
 
-BOARD_PIXELS = 360
+BOARD_PIXELS = 300
 current_board_size = 8
 start_position = [0, 0]
 
