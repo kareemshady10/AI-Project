@@ -326,6 +326,9 @@ def solve_genetic(
         config: Population and operator settings; defaults to ``GAConfig()``.
         seed: Optional random seed for a reproducible run.
 
+    A closed tour is impossible on odd square boards and on square boards
+    smaller than 6, so those closed-tour requests are rejected immediately.
+
     Returns:
         A ``GAResult``.  ``tour`` is populated only if the independent
         validity conditions are met; otherwise the best permutation and its
@@ -337,8 +340,12 @@ def solve_genetic(
     run_config.validate()
     fixed_start = _cell_to_index(start, size)
     rng = Random(seed)
+    if run_config.closed_tour and (size < 6 or size % 2):
+        raise ValueError("closed square-board tours require an even board size of at least 6")
     maximum_fitness = size * size - 1 + int(run_config.closed_tour)
-    tracemalloc.start()
+    owns_tracemalloc = not tracemalloc.is_tracing()
+    if owns_tracemalloc:
+        tracemalloc.start()
     start_time = perf_counter()
     population = [
         _make_random_chromosome(size, fixed_start, rng)
@@ -406,7 +413,8 @@ def solve_genetic(
         elapsed_seconds = perf_counter() - start_time
         _, peak_memory_bytes = tracemalloc.get_traced_memory()
     finally:
-        tracemalloc.stop()
+        if owns_tracemalloc:
+            tracemalloc.stop()
 
     best_candidate = tuple(_index_to_cell(index, size) for index in best_chromosome)
     found = best_score == maximum_fitness and validate_tour(
